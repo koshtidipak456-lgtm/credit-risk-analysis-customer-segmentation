@@ -119,9 +119,6 @@ The notebook generates:
 
 This practical does not establish whether a customer will repay or default on a loan. Actual credit-risk classification requires a suitable target variable, such as historical repayment or default status.
 
-## Author
-
-MBA – FinTech
 
 ## Disclaimer
 
